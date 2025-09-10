@@ -1,0 +1,41 @@
+{
+  "folders": [
+    {
+      "name": "Mobile App",
+      "path": "./mobile"
+    },
+    {
+      "name": "Shared",
+      "path": "./shared"
+    },
+    {
+      "name": "Content Packs",
+      "path": "./content-packs"
+    }
+  ],
+  "settings": {
+    "dart.flutterSdkPath": "",
+    "dart.lineLength": 80,
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": true
+    },
+    "files.exclude": {
+      "**/build": true,
+      "**/.dart_tool": true,
+      "**/.packages": true,
+      "**/.pub": true
+    },
+    "search.exclude": {
+      "**/build": true,
+      "**/.dart_tool": true,
+      "**/node_modules": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "dart-code.dart-code",
+      "dart-code.flutter"
+    ]
+  }
+}

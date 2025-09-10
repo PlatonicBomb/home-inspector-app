@@ -1,0 +1,45 @@
+{
+  "folders": [
+    {
+      "name": "MCP Server",
+      "path": "./mcp-server"
+    },
+    {
+      "name": "Shared",
+      "path": "./shared"
+    },
+    {
+      "name": "Content Packs",
+      "path": "./content-packs"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "./mcp-server/venv/bin/python",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.formatting.provider": "black",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": true
+    },
+    "files.exclude": {
+      "**/__pycache__": true,
+      "**/*.pyc": true,
+      "**/node_modules": true,
+      "**/venv": true
+    },
+    "search.exclude": {
+      "**/__pycache__": true,
+      "**/node_modules": true,
+      "**/venv": true,
+      "**/build": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "ms-python.black-formatter",
+      "ms-python.pylint"
+    ]
+  }
+}

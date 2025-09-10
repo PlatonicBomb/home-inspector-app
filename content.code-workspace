@@ -1,0 +1,39 @@
+{
+  "folders": [
+    {
+      "name": "Content Packs",
+      "path": "./content-packs"
+    },
+    {
+      "name": "Shared",
+      "path": "./shared"
+    },
+    {
+      "name": "Documentation",
+      "path": "./docs"
+    }
+  ],
+  "settings": {
+    "json.schemas": [
+      {
+        "fileMatch": ["**/content-packs/**/*.json"],
+        "url": "./shared/schemas/content-pack.schema.json"
+      }
+    ],
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "files.associations": {
+      "*.json": "jsonc"
+    },
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.git": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-vscode.vscode-json"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+# Flutter/Dart
+mobile/build/
+mobile/.dart_tool/
+mobile/.packages
+mobile/.pub-cache/
+mobile/.pub/
+mobile/pubspec.lock
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+
+# MCP Server
+mcp-server/node_modules/
+mcp-server/__pycache__/
+mcp-server/*.pyc
+mcp-server/.env
+mcp-server/venv/
+mcp-server/.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Build artifacts
+dist/
+build/
+*.apk
+*.ipa
+*.aab
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+.tmp/
